@@ -1,0 +1,9 @@
+[package]
+name = "test-gitapp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+axum = "0.8.9"
+tokio = { version = "1.55.1", features = ["full"] }
